@@ -6,6 +6,11 @@ The objective is to understand how different property features influence price a
 
 ---
 
+👉 **Live App:**  
+https://huggingface.co/spaces/Vyomsharma/House_Price_Estimator
+
+---
+
 ## 📌 Project Overview
 
 House prices are influenced by multiple structural and location-based factors. This project applies supervised learning techniques to estimate property prices based on feature patterns learned from historical data.
@@ -18,6 +23,8 @@ The notebook covers:
 - Model training
 - Performance evaluation
 - Prediction and interpretation
+- Serialization using `joblib`
+- Web deployment with Gradio + HuggingFace Spaces
 
 ---
 
@@ -42,7 +49,10 @@ These variables are used to train a regression model to estimate price.
 - **NumPy & Pandas** — data processing
 - **Matplotlib / Seaborn** — visualization
 - **Scikit-learn** — machine learning models
-
+- Joblib — model persistence
+- Gradio — web interface
+- HuggingFace Spaces — deployment
+  
 ---
 
 ## 🚀 Workflow
@@ -63,39 +73,30 @@ The trained model captures key relationships between housing features and price.
 
 ---
 
-## 🎯 Learning Outcomes
+## 📈 Learning Outcomes
 
-This project reinforces:
+This project demonstrates:
 
-- Supervised learning fundamentals
-- Regression modeling
-- Feature preprocessing
-- Model evaluation
-- Real-world ML pipeline design
-
----
-
-## ▶ How to Run
-
-```bash
-git clone https://github.com/your-username/house-price-prediction.git
-cd house-price-prediction
-jupyter notebook
-```
-
-Open the notebook and run all cells.
+- Practical regression modeling
+- Feature preprocessing pipelines
+- Custom scikit-learn transformers
+- Model serialization & reproducibility
+- ML app deployment
+- Interactive user interfaces for ML models
 
 ---
 
 ## 📌 Future Improvements
 
 - Hyperparameter tuning
-- Feature selection optimization
-- Advanced models (XGBoost / Random Forest)
 - Cross-validation
-- Deployment as a web app
-
+- Advanced ensemble models
+- Model explainability (SHAP/LIME)
+- REST API backend
+- Docker deployment
+  
 ---
+
 
 ## 📄 License
 
